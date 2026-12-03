@@ -1,0 +1,12 @@
+{
+    "name": "formulaire-docker",
+    "version": "1.0.0",
+    "description": "Mon premier formulaire avec Node.js et Docker",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "express": "^5.1.0"
+    }
+}

@@ -1,0 +1,26 @@
+[
+    {
+        "nom": "ikram",
+        "email": "karomawidad07@gmail.com",
+        "etablissement": "fst ",
+        "filiere": "SMI"
+    },
+    {
+        "nom": "aya",
+        "email": "aya@gmail.com",
+        "etablissement": "fst",
+        "filiere": "ilisi"
+    },
+    {
+        "nom": "najlae",
+        "email": "najlaecharroudi@gmail.com",
+        "etablissement": "FST",
+        "filiere": "ilisi2"
+    },
+    {
+        "nom": "omar",
+        "email": "oamar@gmail.com",
+        "etablissement": "FST",
+        "filiere": "sma"
+    }
+]
